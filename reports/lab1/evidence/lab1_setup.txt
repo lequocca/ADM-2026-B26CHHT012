@@ -1,0 +1,21 @@
+﻿PS> .\.venv\Scripts\python.exe --version
+Python 3.11.16
+PS> java.exe -version
+openjdk version "17.0.21.1" 2026-11-17
+OpenJDK Runtime Environment Temurin-17.0.21.1+2 (build 17.0.21.1+2)
+OpenJDK 64-Bit Server VM Temurin-17.0.21.1+2 (build 17.0.21.1+2, mixed mode, sharing)
+PS> $env:JAVA_HOME
+C:\Users\ADMIN\ADM_Lab01_Tools\jdk17\jdk-17.0.21.1+2
+PS> .\.venv\Scripts\python.exe -c "import pyspark; print(pyspark.__version__)"
+3.5.10
+PS> Get-ChildItem -Force -Name
+.venv
+data
+lake
+models
+reports
+scripts
+.gitignore
+README.md
+requirements.txt
+SUBMISSION_GUIDE.md

@@ -1,0 +1,162 @@
+{
+  "hours": [
+    {
+      "hr": 0,
+      "records": 519,
+      "total_rentals": 38482,
+      "mean_rentals": 74.14643545279384
+    },
+    {
+      "hr": 1,
+      "records": 519,
+      "total_rentals": 37622,
+      "mean_rentals": 72.48940269749518
+    },
+    {
+      "hr": 2,
+      "records": 519,
+      "total_rentals": 38112,
+      "mean_rentals": 73.43352601156069
+    },
+    {
+      "hr": 3,
+      "records": 519,
+      "total_rentals": 37285,
+      "mean_rentals": 71.84007707129095
+    },
+    {
+      "hr": 4,
+      "records": 519,
+      "total_rentals": 38402,
+      "mean_rentals": 73.99229287090559
+    },
+    {
+      "hr": 5,
+      "records": 519,
+      "total_rentals": 36847,
+      "mean_rentals": 70.9961464354528
+    },
+    {
+      "hr": 6,
+      "records": 519,
+      "total_rentals": 38233,
+      "mean_rentals": 73.66666666666667
+    },
+    {
+      "hr": 7,
+      "records": 519,
+      "total_rentals": 133856,
+      "mean_rentals": 257.91136801541427
+    },
+    {
+      "hr": 8,
+      "records": 519,
+      "total_rentals": 133294,
+      "mean_rentals": 256.82851637764935
+    },
+    {
+      "hr": 9,
+      "records": 519,
+      "total_rentals": 84828,
+      "mean_rentals": 163.4450867052023
+    },
+    {
+      "hr": 10,
+      "records": 519,
+      "total_rentals": 84425,
+      "mean_rentals": 162.66859344894027
+    },
+    {
+      "hr": 11,
+      "records": 519,
+      "total_rentals": 83193,
+      "mean_rentals": 160.29479768786126
+    },
+    {
+      "hr": 12,
+      "records": 519,
+      "total_rentals": 83942,
+      "mean_rentals": 161.73795761078998
+    },
+    {
+      "hr": 13,
+      "records": 519,
+      "total_rentals": 85213,
+      "mean_rentals": 164.1868978805395
+    },
+    {
+      "hr": 14,
+      "records": 519,
+      "total_rentals": 84161,
+      "mean_rentals": 162.15992292870905
+    },
+    {
+      "hr": 15,
+      "records": 519,
+      "total_rentals": 83480,
+      "mean_rentals": 160.84778420038535
+    },
+    {
+      "hr": 16,
+      "records": 519,
+      "total_rentals": 83364,
+      "mean_rentals": 160.6242774566474
+    },
+    {
+      "hr": 17,
+      "records": 519,
+      "total_rentals": 134106,
+      "mean_rentals": 258.39306358381504
+    },
+    {
+      "hr": 18,
+      "records": 519,
+      "total_rentals": 134413,
+      "mean_rentals": 258.9845857418112
+    },
+    {
+      "hr": 19,
+      "records": 519,
+      "total_rentals": 83605,
+      "mean_rentals": 161.08863198458573
+    },
+    {
+      "hr": 20,
+      "records": 519,
+      "total_rentals": 84583,
+      "mean_rentals": 162.97302504816955
+    },
+    {
+      "hr": 21,
+      "records": 519,
+      "total_rentals": 37466,
+      "mean_rentals": 72.1888246628131
+    },
+    {
+      "hr": 22,
+      "records": 519,
+      "total_rentals": 38702,
+      "mean_rentals": 74.57032755298651
+    },
+    {
+      "hr": 23,
+      "records": 519,
+      "total_rentals": 37422,
+      "mean_rentals": 72.10404624277457
+    }
+  ],
+  "independent_checks": [
+    {
+      "hr": 8,
+      "csv_records": 519,
+      "csv_sum": 133294,
+      "csv_mean": 256.82851637764935
+    },
+    {
+      "hr": 18,
+      "csv_records": 519,
+      "csv_sum": 134413,
+      "csv_mean": 258.9845857418112
+    }
+  ]
+}

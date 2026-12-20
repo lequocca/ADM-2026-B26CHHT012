@@ -1,0 +1,14 @@
+{
+  "master": "local[2]",
+  "rows": 5000000,
+  "input_partitions": 2,
+  "shuffle_partitions": 4,
+  "driver_memory": "2g",
+  "warmup_runs": 1,
+  "measured_seconds": [
+    0.3689005999995061,
+    0.2890694000006988,
+    0.26317399999970803
+  ],
+  "median_seconds": 0.2890694000006988
+}

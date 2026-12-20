@@ -1,0 +1,338 @@
+{
+  "source": "data/raw/hour.csv",
+  "rows": 17544,
+  "columns": 17,
+  "spark_schema": [
+    {
+      "name": "instant",
+      "type": "integer",
+      "nullable": true,
+      "metadata": {}
+    },
+    {
+      "name": "dteday",
+      "type": "date",
+      "nullable": true,
+      "metadata": {}
+    },
+    {
+      "name": "season",
+      "type": "integer",
+      "nullable": true,
+      "metadata": {}
+    },
+    {
+      "name": "yr",
+      "type": "integer",
+      "nullable": true,
+      "metadata": {}
+    },
+    {
+      "name": "mnth",
+      "type": "integer",
+      "nullable": true,
+      "metadata": {}
+    },
+    {
+      "name": "hr",
+      "type": "integer",
+      "nullable": true,
+      "metadata": {}
+    },
+    {
+      "name": "holiday",
+      "type": "integer",
+      "nullable": true,
+      "metadata": {}
+    },
+    {
+      "name": "weekday",
+      "type": "integer",
+      "nullable": true,
+      "metadata": {}
+    },
+    {
+      "name": "workingday",
+      "type": "integer",
+      "nullable": true,
+      "metadata": {}
+    },
+    {
+      "name": "weathersit",
+      "type": "integer",
+      "nullable": true,
+      "metadata": {}
+    },
+    {
+      "name": "temp",
+      "type": "double",
+      "nullable": true,
+      "metadata": {}
+    },
+    {
+      "name": "atemp",
+      "type": "double",
+      "nullable": true,
+      "metadata": {}
+    },
+    {
+      "name": "hum",
+      "type": "double",
+      "nullable": true,
+      "metadata": {}
+    },
+    {
+      "name": "windspeed",
+      "type": "double",
+      "nullable": true,
+      "metadata": {}
+    },
+    {
+      "name": "casual",
+      "type": "integer",
+      "nullable": true,
+      "metadata": {}
+    },
+    {
+      "name": "registered",
+      "type": "integer",
+      "nullable": true,
+      "metadata": {}
+    },
+    {
+      "name": "cnt",
+      "type": "integer",
+      "nullable": true,
+      "metadata": {}
+    }
+  ],
+  "sample": [
+    {
+      "instant": 1,
+      "dteday": "2011-01-01",
+      "season": 1,
+      "yr": 0,
+      "mnth": 1,
+      "hr": 0,
+      "holiday": 1,
+      "weekday": 6,
+      "workingday": 0,
+      "weathersit": 1,
+      "temp": 0.1348,
+      "atemp": 0.1341,
+      "hum": 0.6445,
+      "windspeed": 0.2177,
+      "casual": 16,
+      "registered": 20,
+      "cnt": 36
+    },
+    {
+      "instant": 2,
+      "dteday": "2011-01-01",
+      "season": 1,
+      "yr": 0,
+      "mnth": 1,
+      "hr": 1,
+      "holiday": 1,
+      "weekday": 6,
+      "workingday": 0,
+      "weathersit": 1,
+      "temp": 0.2868,
+      "atemp": 0.296,
+      "hum": 0.4152,
+      "windspeed": 0.2312,
+      "casual": 5,
+      "registered": 7,
+      "cnt": 12
+    },
+    {
+      "instant": 3,
+      "dteday": "2011-01-01",
+      "season": 1,
+      "yr": 0,
+      "mnth": 1,
+      "hr": 2,
+      "holiday": 1,
+      "weekday": 6,
+      "workingday": 0,
+      "weathersit": 2,
+      "temp": 0.1686,
+      "atemp": 0.1552,
+      "hum": 0.5452,
+      "windspeed": 0.2213,
+      "casual": 11,
+      "registered": 13,
+      "cnt": 24
+    },
+    {
+      "instant": 4,
+      "dteday": "2011-01-01",
+      "season": 1,
+      "yr": 0,
+      "mnth": 1,
+      "hr": 3,
+      "holiday": 1,
+      "weekday": 6,
+      "workingday": 0,
+      "weathersit": 2,
+      "temp": 0.1468,
+      "atemp": 0.1258,
+      "hum": 0.3923,
+      "windspeed": 0.2669,
+      "casual": 15,
+      "registered": 18,
+      "cnt": 33
+    },
+    {
+      "instant": 5,
+      "dteday": "2011-01-01",
+      "season": 1,
+      "yr": 0,
+      "mnth": 1,
+      "hr": 4,
+      "holiday": 1,
+      "weekday": 6,
+      "workingday": 0,
+      "weathersit": 3,
+      "temp": 0.3046,
+      "atemp": 0.2774,
+      "hum": 0.7801,
+      "windspeed": 0.2498,
+      "casual": 6,
+      "registered": 7,
+      "cnt": 13
+    },
+    {
+      "instant": 6,
+      "dteday": "2011-01-01",
+      "season": 1,
+      "yr": 0,
+      "mnth": 1,
+      "hr": 5,
+      "holiday": 1,
+      "weekday": 6,
+      "workingday": 0,
+      "weathersit": 1,
+      "temp": 0.2319,
+      "atemp": 0.2218,
+      "hum": 0.7601,
+      "windspeed": 0.3502,
+      "casual": 5,
+      "registered": 6,
+      "cnt": 11
+    },
+    {
+      "instant": 7,
+      "dteday": "2011-01-01",
+      "season": 1,
+      "yr": 0,
+      "mnth": 1,
+      "hr": 6,
+      "holiday": 1,
+      "weekday": 6,
+      "workingday": 0,
+      "weathersit": 1,
+      "temp": 0.3,
+      "atemp": 0.3086,
+      "hum": 0.4972,
+      "windspeed": 0.3213,
+      "casual": 11,
+      "registered": 13,
+      "cnt": 24
+    },
+    {
+      "instant": 8,
+      "dteday": "2011-01-01",
+      "season": 1,
+      "yr": 0,
+      "mnth": 1,
+      "hr": 7,
+      "holiday": 1,
+      "weekday": 6,
+      "workingday": 0,
+      "weathersit": 1,
+      "temp": 0.254,
+      "atemp": 0.2849,
+      "hum": 0.7191,
+      "windspeed": 0.2501,
+      "casual": 44,
+      "registered": 54,
+      "cnt": 98
+    },
+    {
+      "instant": 9,
+      "dteday": "2011-01-01",
+      "season": 1,
+      "yr": 0,
+      "mnth": 1,
+      "hr": 8,
+      "holiday": 1,
+      "weekday": 6,
+      "workingday": 0,
+      "weathersit": 1,
+      "temp": 0.2469,
+      "atemp": 0.2333,
+      "hum": 0.2999,
+      "windspeed": 0.349,
+      "casual": 51,
+      "registered": 62,
+      "cnt": 113
+    },
+    {
+      "instant": 10,
+      "dteday": "2011-01-01",
+      "season": 1,
+      "yr": 0,
+      "mnth": 1,
+      "hr": 9,
+      "holiday": 1,
+      "weekday": 6,
+      "workingday": 0,
+      "weathersit": 1,
+      "temp": 0.2161,
+      "atemp": 0.219,
+      "hum": 0.6778,
+      "windspeed": 0.384,
+      "casual": 61,
+      "registered": 75,
+      "cnt": 136
+    }
+  ],
+  "descriptive": [
+    {
+      "summary": "count",
+      "temp": "17544",
+      "hum": "17544",
+      "windspeed": "17544",
+      "cnt": "17544"
+    },
+    {
+      "summary": "mean",
+      "temp": "0.49922735978112026",
+      "hum": "0.5994146602827182",
+      "windspeed": "0.2503816917464666",
+      "cnt": "143.09256725946193"
+    },
+    {
+      "summary": "stddev",
+      "temp": "0.22101029714281975",
+      "hum": "0.1482630248778747",
+      "windspeed": "0.0897172830909322",
+      "cnt": "77.161632662834"
+    },
+    {
+      "summary": "min",
+      "temp": "0.0192",
+      "hum": "0.0",
+      "windspeed": "0.0",
+      "cnt": "1"
+    },
+    {
+      "summary": "max",
+      "temp": "0.9951",
+      "hum": "1.0",
+      "windspeed": "0.5956",
+      "cnt": "388"
+    }
+  ]
+}
